@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> ## 🚀 Repository Moved to `BetterCallShiv/AlphaLemuroid`
+> ## 🚀 Repository Moved
 > Active development and all future releases have moved to the new standalone repository:
 >
 > 👉 **[https://github.com/BetterCallShiv/AlphaLemuroid](https://github.com/BetterCallShiv/AlphaLemuroid)**
